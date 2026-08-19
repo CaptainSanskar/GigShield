@@ -1,0 +1,258 @@
+I'll conduct comprehensive research on Zepto's gig worker relationships. Let me search across multiple dimensions.
+I have gathered extensive information across multiple dimensions of Zepto's gig worker relationships. Here is the comprehensive research report.
+
+---
+
+# Comprehensive Research: Zepto's Relationship with Gig Workers
+
+## 1. Executive Summary
+
+Zepto (operating through **KiranaKart Technologies Private Limited**) engages its delivery partners ("Zeptons") under an **independent contractor model**, explicitly classifying them as non-employees. The relationship is governed by a **Service Agreement for Pick-Up and Delivery**, supplemented by payout schemes, privacy policies, and operational guidelines. Zepto has been rated **4 out of 10** in the Fairwork India Ratings 2024, scoring points for Fair Conditions and Fair Contracts but failing on Fair Pay and Fair Representation. The company is currently embroiled in significant legal battles, including a **Karnataka High Court challenge** against the state's gig workers welfare law and is subject to nationwide worker protests over pay cuts and unsafe delivery targets.
+
+---
+
+## 2. Core Contractual Documents
+
+### 2.1 Service Agreement for Pick-Up and Delivery (Primary Contract)
+
+| Attribute | Detail |
+|-----------|--------|
+| **Parties** | Individual ("Zepton" / "You") ↔ KiranaKart Technologies Private Limited ("Zepto") |
+| **Nature** | Contract for Service (Principal-to-Principal) |
+| **Key Clauses** | |
+| **Relationship** | Non-exclusive, independent contractor. Explicitly states: *"You are neither an employee of the vendor or Us and are solely responsible for the claims or damages arising out of Services provided by You to Us as an independent service provider."* |
+| **Services** | Pick-up and delivery tasks; other assigned tasks. Must use the "Partner App" mandatorily. |
+| **Service Fees** | Calculated using distance, time, demand, traffic, weather, customer rating. Paid weekly (or other periodic basis) after tax deduction. |
+| **Deductions** | Onboarding fees, training fees, quality conservation fees, refundable security deposit deducted from payouts. |
+| **Termination** | 60-day abandonment clause; 30-day final payout after termination; return of all branded merchandise. |
+| **Liability** | Workers must purchase their own vehicle insurance, personal accidental death coverage, and health insurance at their own cost. |
+| **Governing Law** | Laws of India; disputes subject to courts at Mumbai (per customer T&Cs) / Bengaluru (per newer versions). |
+
+**Source:** [Zepto DE Agreement](https://www.zeptonow.com/s/de-agreement) 
+
+### 2.2 Recruitment Consultancy Agreement (Sourcing Model)
+
+A separate agreement between recruitment consultancies and KiranaKart Technologies for rider onboarding services. Defines non-exclusive services, KYC compliance, invoicing, and intellectual property rights.
+
+**Source:** [Scribd - Recruitment Consultancy Agreement](https://www.scribd.com/document/672689126/Recruitment-Consultancy-Agreement-for-Rider-Zepto-sourcing-Model) 
+
+---
+
+## 3. Policies Governing Gig Workers
+
+### 3.1 Onboarding & Eligibility Requirements
+
+| Requirement | Detail |
+|-------------|--------|
+| Age | 18+ adult Indian inhabitant |
+| Background | No criminal convictions or pending cases |
+| Health | No infectious diseases |
+| Documents | Valid PAN, email ID, KYC (identity/address proof), bank details, valid driving license, vehicle RC, pollution certificate |
+| Verification | Mandatory background verification meeting |
+| Equipment | Own two-wheeler, smartphone, vehicle insurance, personal accident insurance, health insurance |
+
+### 3.2 Payment & Incentive Policies
+
+| Aspect | Detail |
+|--------|--------|
+| **Payout Frequency** | Weekly (with daily withdrawal option available) |
+| **Calculation Factors** | Distance, time consumed, demand, road traffic, weather, customer rating |
+| **Payment Query Window** | 48 hours from receipt |
+| **Deductions** | Onboarding fees, training fees, quality conservation fees, security deposit, TDS (if no PAN furnished) |
+| **Incentives** | Daily and weekly incentive structures exist (specifics vary by city and are communicated via the Partner App) |
+| **Cash on Delivery** | Must deposit same day at collection centers |
+
+**Source:** [Alpha Reach Jobs Guide](https://alphareach.tech/blog/jobs-at-zepto-full-guide-2026/) 
+
+### 3.3 Insurance Policies
+
+Zepto requires delivery partners to purchase insurance **at their own cost**:
+
+| Insurance Type | Responsibility | Zepto Provision |
+|----------------|----------------|---------------|
+| Vehicle Insurance | Worker (mandatory per Motor Vehicles Act) | Not provided |
+| Personal Accidental Death Coverage | Worker (mandatory per contract) | Not provided |
+| Health Insurance | Worker (mandatory per contract) | Not provided |
+
+However, the **Fairwork India Ratings 2024** noted that Zepto provides **accident insurance coverage at no additional cost** to workers, along with monetary compensation for income loss due to non-accident medical reasons, and ensures worker standing is not negatively affected after approved breaks. This appears to be a voluntary benefit beyond contractual obligations.
+
+**Source:** [Fairwork India Report 2024](https://fair.work/wp-content/uploads/sites/17/2024/10/Fairwork_India_Report_2024.pdf) 
+
+### 3.4 Suspension, Deactivation & Termination Policies
+
+| Trigger | Consequence |
+|---------|-------------|
+| Abandonment (failure to notify Zepto before stopping services) | Account suspension, deduction of all receivables + taxes, security deposit withheld for 60 days |
+| Breach of Annexure 1 dos and don'ts | Appropriate action including termination |
+| Tampering/damaging goods | Recovery of losses from worker |
+| Alcohol/substance use while working | Termination + reporting to authorities |
+| Harassment complaints | Investigation and appropriate action |
+| Misuse of branded merchandise | Disciplinary action |
+| Allowing others to use Partner App | Account action |
+
+**Key Contractual Provisions:**
+- **Clause 5.2.3:** If a worker fails to notify Zepto before stopping services, they are considered "Abandoned." Zepto suspends the account and deducts all receivables.
+- **Clause 5.2.5:** After 60 days of abandonment with no recovery, refundable security deposit is returned (subject to clearing dues).
+- **Clause 5.3.2:** Final payment within 30 days of agreement end after all deductions.
+
+### 3.5 Grievance Redressal Mechanism
+
+| Level | Channel | Timeline |
+|-------|---------|----------|
+| **Primary** | Partner App chat support / call center | Real-time |
+| **Secondary** | Email to support/grievance officer | 48 hours acknowledgment, 30 days resolution |
+| **Karnataka-specific** | Internal Dispute Resolution Committee (IDRC) - 1 chairperson, 2 management, 3 senior gig workers | 14 days action-taken report, 45 days final order |
+| **Appellate** | Karnataka Gig Workers Welfare Board / Grievance Redressal Officer | As per Karnataka Sakala Services Act, 2011 |
+
+**Note:** Under the Karnataka Platform-Based Gig Workers Act, 2025, Zepto is legally required to constitute an IDRC with worker representation. The company has challenged this requirement in the Karnataka High Court.
+
+---
+
+## 4. Legal & Regulatory Landscape
+
+### 4.1 Central Legislation: Code on Social Security, 2020
+
+| Aspect | Detail |
+|--------|--------|
+| **Effective Date** | November 21, 2025 |
+| **Key Provision** | First central law to legally recognize "gig workers" and "platform workers" |
+| **Aggregator Obligations** | Registration on e-Shram portal, contribution to Social Security Fund |
+| **Zepto Status** | Onboarded on e-Shram portal as of January 2026 |
+
+**Source:** [PIB Press Release](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220307&reg=3&lang=1) 
+
+### 4.2 State Legislation: Karnataka Platform-Based Gig Workers (Social Security and Welfare) Act, 2025
+
+| Aspect | Detail |
+|--------|--------|
+| **Enforcement Date** | May 30, 2025 |
+| **Key Requirements** | Welfare fee (1-5% of payout), worker registration, IDRC constitution, PWFVS integration, algorithm transparency |
+| **Welfare Fee** | 1% to 5% per transaction (sector-specific rates notified February 12, 2026) |
+| **Worker Rights** | Registration with Unique ID, social security schemes, grievance redressal, 14-day termination notice, fair contracts |
+
+**Source:** [PRS India - Karnataka Act PDF](https://prsindia.org/files/bills_acts/acts_states/karnataka/2025/Act72of2025KA.pdf) 
+
+### 4.3 Active Litigation
+
+#### A. Karnataka High Court Writ Petition (Zepto as Petitioner)
+- **Filed:** June 27, 2026
+- **Petitioners:** IAMAI, Eternal Ltd. (Zomato), **Zepto**, Swiggy, Urban Company, Valmo Transportation
+- **Respondents:** State of Karnataka, Karnataka Gig Workers Welfare Board
+- **Prayer:** Declare Karnataka Platform-Based Gig Workers Act, 2025 unconstitutional; quash rules, welfare board notification, and compliance notices
+- **Grounds:** 
+  - Doctrine of repugnancy (Article 254) - central Code on Social Security already occupies the field
+  - Dual compliance burden (paying welfare fees under both central and state regimes)
+  - Arbitrary, violates Article 14
+  - Algorithm disclosure requirements compromise trade secrets
+- **Status:** Yet to be listed for hearing
+
+**Source:** [The Hindu](https://www.thehindu.com/news/national/karnataka/leading-aggregators-like-swiggy-zepto-zomato-move-karnataka-high-court-challenging-constitutional-validity-of-states-gig-workers-welfare-law/article71162126.ece) 
+
+#### B. Supreme Court PIL (IFAT Petition - Zepto as Industry Subject)
+- **Filed:** September 9, 2021
+- **Petitioner:** Indian Federation of App-Based Transport Workers (IFAT)
+- **Respondents:** Union of India, Ola, Uber, Swiggy, Zomato (Zepto was not initially named but is part of the industry under scrutiny)
+- **Prayer:** Declare gig workers as "unorganized workers" under the Unorganised Workers Social Security Act, 2008; extend social security benefits
+- **Grounds:** Violation of Articles 14, 21, and 23; forced labor through contractual misclassification
+- **Status:** Ongoing; Union government asked to provide timeline for Code implementation
+
+**Source:** [Supreme Court Observer](https://www.scobserver.in/reports/social-security-for-gig-workers-day-2-pull-up-your-socks-supreme-court-tells-union-on-delays-in-implementing-the-social-security-code/) 
+
+---
+
+## 5. Worker Protests & Industrial Actions
+
+| Date | Event | Details |
+|------|-------|---------|
+| **May 2025** | Hyderabad Strike | Zepto delivery workers launched indefinite strike over decreased payouts (from ₹35/order to ₹10-15/order) and labor rights violations |
+| **December 25, 2025** | Nationwide Flash Strike | ~40,000 workers across Swiggy, Zomato, Zepto, Amazon, Flipkart protested falling incomes, unsafe 10-minute delivery targets, arbitrary ID blocking, lack of social security |
+| **December 31, 2025** | New Year's Eve Strike | Continued protests demanding restoration of old payout structure, removal of 10-minute delivery option, grievance redressal, social security |
+| **Key Demands** | | Fair wages, end to 10-minute delivery, transparent algorithms, accident insurance, ID block appeals, weekly payment guarantees, right to organize |
+
+**Source:** [Times of India](https://timesofindia.indiatimes.com/city/hyderabad/remove-10-minute-delivery-option-gig-workers-launch-nationwide-strike-on-new-year-eve/articleshow/126263616.cms) 
+
+---
+
+## 6. Third-Party Assessments
+
+### 6.1 Fairwork India Ratings 2024
+
+| Principle | Zepto's Score | Max Points |
+|-----------|---------------|------------|
+| Fair Pay | 0 | 2 |
+| Fair Conditions | 2 | 2 |
+| Fair Contracts | 2 | 2 |
+| Fair Management | 0 | 2 |
+| Fair Representation | 0 | 2 |
+| **TOTAL** | **4/10** | **10** |
+
+**Key Observations:**
+- **Fair Conditions (2/2):** Provides safety equipment, periodic training, accident insurance at no cost, income loss compensation for non-accident medical reasons, no negative standing after approved breaks.
+- **Fair Contracts (2/2):** Multi-lingual accessible contracts, data protection protocols, change notification clause, compensation for app malfunctions, Code of Conduct for subcontractors, transparent dynamic pricing variables.
+- **Fair Pay (0/2):** No minimum wage policy guaranteeing local minimum wage after costs.
+- **Fair Management (0/2):** No evidence of regular external audits of algorithms for bias.
+- **Fair Representation (0/2):** No documented willingness to recognize collective bodies.
+
+**Source:** [Fairwork India Report 2024 PDF](https://fair.work/wp-content/uploads/sites/17/2024/10/Fairwork_India_Report_2024.pdf) 
+
+---
+
+## 7. Complete Document Inventory Table
+
+| # | Document/Policy | Description | Latest Version/Date | Official Source | Direct Download Link | Availability |
+|---|---------------|-------------|---------------------|-----------------|----------------------|--------------|
+| 1 | **Service Agreement for Pick-Up and Delivery** | Primary contract between Zepton (delivery partner) and KiranaKart Technologies. Governs services, fees, relationship, eligibility, termination, deductions, and dos/don'ts. | Current (as of 2026) | [Zepto Official](https://www.zeptonow.com/s/de-agreement) | [Link](https://www.zeptonow.com/s/de-agreement) | **Public** |
+| 2 | **Annexure 1 (Do's and Don'ts)** | Operational guidelines attached to the Service Agreement covering conduct, safety, equipment, alcohol/tobacco delivery rules, traffic compliance, and customer interaction. | Current (bundled with Agreement) | [Zepto Official](https://www.zeptonow.com/s/de-agreement) | [Link](https://www.zeptonow.com/s/de-agreement) | **Public** |
+| 3 | **Payout Scheme / Incentive Structure** | Dynamic fee structure based on distance, time, demand, traffic, weather, customer rating. Includes daily/weekly incentives. | Updated periodically | Partner App (in-app) | N/A (In-app only) | **Not Public** (in-app) |
+| 4 | **Terms of Service (Customer Platform)** | Governs customer use of Zepto platform. Contains clauses on third-party delivery providers, suspension, discrimination, and grievance redressal. | v1.5, December 18, 2024 | [Zepto](https://zepto-landing-page.webflow.io/terms-of-service) / [Zepto Official](https://www.zepto.com/s/terms-of-service) | [Link](https://www.zepto.com/s/terms-of-service) | **Public** |
+| 5 | **Privacy Policy** | Data protection policy covering collection, storage, security, and retention of user and worker data. | Current | [Zepto Australia](https://zepto.com.au/legal-and-privacy-policy) / Partner App | [Link](https://zepto.com.au/legal-and-privacy-policy) | **Public** |
+| 6 | **Recruitment Consultancy Agreement** | Contract between Kiranakart Technologies and recruitment agencies for rider onboarding, KYC, and compliance. | Template version | [Scribd](https://www.scribd.com/document/672689126/Recruitment-Consultancy-Agreement-for-Rider-Zepto-sourcing-Model) | [Link](https://www.scribd.com/document/672689126/Recruitment-Consultancy-Agreement-for-Rider-Zepto-sourcing-Model) | **Public** (leaked/template) |
+| 7 | **Fairwork India Ratings 2024** | Independent academic assessment of Zepto's labor standards across 5 principles. Zepto scored 4/10. | October 2024 | [Fairwork](https://fair.work/wp-content/uploads/sites/17/2024/10/Fairwork_India_Report_2024.pdf) | [PDF Download](https://fair.work/wp-content/uploads/sites/17/2024/10/Fairwork_India_Report_2024.pdf) | **Public** |
+| 8 | **Karnataka Platform-Based Gig Workers (Social Security and Welfare) Act, 2025** | State law imposing welfare fees, registration, IDRC, and social security obligations on aggregators including Zepto. | September 12, 2025 (effective May 30, 2025) | [PRS India](https://prsindia.org/files/bills_acts/acts_states/karnataka/2025/Act72of2025KA.pdf) | [PDF Download](https://prsindia.org/files/bills_acts/acts_states/karnataka/2025/Act72of2025KA.pdf) | **Public** |
+| 9 | **Karnataka Platform-Based Gig Workers (Social Security and Welfare) Rules, 2025** | Operational rules under the Karnataka Act prescribing registration, PWFVS, IDRC composition, and compliance timelines. | November 19, 2025 | Karnataka Government Gazette | Via legal databases | **Public** |
+| 10 | **Code on Social Security, 2020** | Central legislation recognizing gig/platform workers and mandating social security schemes and aggregator contributions. | Effective November 21, 2025 | Government of India | [Legislative Database](https://www.indiacode.nic.in/) | **Public** |
+| 11 | **e-Shram Portal Aggregator Module Guidelines** | Government directive requiring aggregators (including Zepto) to register and share worker data via API. | December 2024 / June 2026 | [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220307&reg=3&lang=1) | [Link](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220307&reg=3&lang=1) | **Public** |
+| 12 | **Karnataka High Court Writ Petition (WP)** | Zepto (via IAMAI) challenging constitutional validity of Karnataka Gig Workers Act. Filed June 27, 2026. | June 2026 | Karnataka High Court Registry | Court records (not digitized) | **Not Public** (court filing) |
+| 13 | **Supreme Court PIL (IFAT Petition)** | IFAT seeking social security for gig workers; industry-wide including Zepto. Filed September 2021. | Ongoing | Supreme Court of India | Court records | **Not Public** (court filing) |
+| 14 | **NITI Aayog Report: India's Booming Gig and Platform Economy** | Government report estimating 7.7 million gig workers (2020-21), projected 23.5 million by 2029-30. | June 2022 | NITI Aayog | [NITI Aayog Website](https://www.niti.gov.in/) | **Public** |
+| 15 | **Study on Status of Platform-Based Gig Workers in Tamil Nadu (2026)** | Academic study referencing Zepto and other platforms in the context of labor rights and social security gaps. | March 2026 | [Fair.work](https://fair.work/wp-content/uploads/sites/17/2026/03/Study-on-the-Status-of-Platform-Based-Gig-Workers-in-Tamil-Nadu-2026.pdf) | [PDF Download](https://fair.work/wp-content/uploads/sites/17/2026/03/Study-on-the-Status-of-Platform-Based-Gig-Workers-in-Tamil-Nadu-2026.pdf) | **Public** |
+| 16 | **Zepto Delivery Partner Onboarding Materials** | KYC requirements, background verification forms, equipment checklists, training modules. | Current | Partner App / Dark Stores | N/A | **Not Public** (in-app/on-site) |
+| 17 | **Zepto Insurance Policy Documentation** | Details of accident insurance and income protection schemes (voluntary benefits beyond contractual requirements). | Current | Internal HR/Partner App | N/A | **Not Public** |
+| 18 | **Zepto Algorithmic Management Policy** | Internal policies on task allocation, dynamic pricing, rating systems, and deactivation algorithms. | Current | Internal | N/A | **Not Public** |
+| 19 | **Zepto IDRC Constitution Documents (Karnataka)** | Internal Dispute Resolution Committee formation documents as mandated by Karnataka law. | Due by May 2026 | Internal / Karnataka Board | N/A | **Not Public** |
+| 20 | **Zepto e-Shram API Integration Records** | Data-sharing compliance records with the government's e-Shram portal. | Ongoing (deadline June 21, 2026) | Ministry of Labour | Government backend | **Not Public** |
+
+---
+
+## 8. Key Findings & Analysis
+
+### Structural Asymmetries
+1. **Cost Shifting:** The Service Agreement places virtually all operational costs on workers (vehicle, fuel, phone, insurance, maintenance) while Zepto controls pricing and task allocation.
+2. **No Employment Protections:** The "principal-to-principal" and "independent contractor" framing explicitly excludes workers from minimum wages, ESI, PF, and workers' compensation.
+3. **Algorithmic Control:** While workers choose login times, Zepto's algorithm controls task allocation, pricing, ratings, and deactivation—creating de facto employer-like control without corresponding obligations.
+
+### Legal Vulnerabilities
+1. **Karnataka Challenge:** Zepto's High Court petition argues dual compliance burdens, but worker unions (IFAT, TGPWU, KAWU) contend the state law merely supplements the central Code.
+2. **Supreme Court Scrutiny:** The pending IFAT PIL questions whether the contractor model itself violates constitutional rights (Articles 14, 21, 23).
+3. **Global Precedent:** The petition cites the UK Supreme Court's Uber ruling on employment misclassification, signaling potential vulnerability for Zepto's model.
+
+### Compliance Status
+- **e-Shram:** Zepto is onboarded on the central e-Shram portal.
+- **Karnataka Act:** Zepto has received compliance notices (IDRC formation, welfare fee payment by July 5, 2026) but is challenging the entire law rather than complying.
+- **Fairwork:** Zepto improved from 2023 to 2024 (accident insurance, income loss compensation) but still lacks minimum wage guarantees and algorithmic transparency audits.
+
+---
+
+## 9. Data Limitations
+
+The following documents were **not found** in publicly accessible form:
+- Detailed payout/incentive scheme documents (in-app only)
+- Internal deactivation/suspension appeal procedures
+- Zepto's specific insurance policy documents (carrier, coverage limits)
+- Dark store employee contracts (separate from delivery partner agreements)
+- Internal algorithmic management documentation
+- Complete court filings (Karnataka HC writ petition, Supreme Court PIL responses)
+
+---
+
+*Research compiled from publicly available sources as of July 26, 2026. Some documents (particularly internal policies and court filings) may not be fully accessible without direct disclosure by Zepto or judicial authorities.*

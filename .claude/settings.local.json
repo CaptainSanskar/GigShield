@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"Get-ChildItem -Force 'C:\\\\Users\\\\Captain\\\\Desktop\\\\GigApp' | Select-Object Mode, Length, Name\")",
+      "Bash(npx expo *)",
+      "Bash(echo \"launched pid $!\")",
+      "Bash(kill 1873)",
+      "Bash(node -e \"console.log\\('node', process.version\\)\")",
+      "Bash(npx jest *)",
+      "Skill(run)",
+      "Bash(node __run_check.js)",
+      "Read(//c/Users/Captain/AppData/Local/npm-cache/_npx/9833c18b2d85bc59/node_modules/playwright/**)",
+      "Bash(node -e \"console.log\\(require\\('C:/Users/Captain/AppData/Local/npm-cache/_npx/9833c18b2d85bc59/node_modules/playwright/package.json'\\).version\\)\")",
+      "Bash(npm run *)",
+      "Bash(node --check src/screens/LoginScreen.js)",
+      "Bash(node --check src/screens/ChatScreen.js)",
+      "PowerShell(Start-Process \"http://localhost:19006\")",
+      "PowerShell(Start-Process \"http://localhost:8000\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8000/)",
+      "Bash(curl *)",
+      "WebFetch(domain:openrouter.ai)",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('\\\\n'.join\\(m['id'] for m in d['data'] if m['id'].endswith\\(':free'\\)\\)\\) | head -40\")",
+      "Bash(echo \"Server: DOWN - restart: cd C:\\\\\\\\Users\\\\\\\\Captain\\\\\\\\Desktop\\\\\\\\GigApp; npx expo start --web --port 8000\")",
+      "Bash(npx --no-install playwright --version)",
+      "Bash(npm ls *)",
+      "Bash(where npx *)",
+      "Bash(node -e \"require\\('playwright'\\); console.log\\('playwright OK'\\)\")",
+      "Bash(node -e \"console.log\\(require.resolve\\('playwright'\\)\\)\")",
+      "Bash(node -e \"const fs=require\\('fs'\\),p=require\\('path'\\); const base='C:/Users/Captain/AppData/Local/npm-cache/_npx'; if\\(fs.existsSync\\(base\\)\\){ function walk\\(d,dep\\){ if\\(dep>3\\)return; for\\(const e of fs.readdirSync\\(d,{withFileTypes:true}\\)\\){ const fp=p.join\\(d,e.name\\); if\\(e.isDirectory\\(\\)\\){ if\\(fs.existsSync\\(p.join\\(fp,'node_modules/playwright/package.json'\\)\\)\\){ console.log\\('FOUND',p.join\\(fp,'node_modules/playwright'\\)\\); } walk\\(fp,dep+1\\); } } } walk\\(base,0\\);} else console.log\\('no npx cache at', base\\);\")",
+      "Bash(export NODE_PATH=\"C:/Users/Captain/AppData/Local/npm-cache/_npx/9833c18b2d85bc59/node_modules\")",
+      "Bash(node __debug_disappear.js)",
+      "Bash(export NODE_PATH=\"C:/Users/Captain/AppData/Local/npm-cache/_npx/e41f203b7505f1fb/node_modules\")",
+      "Bash(node -e \"const {chromium}=require\\('playwright'\\); console.log\\('resolved PW, executablePath:', chromium.executablePath\\(\\)\\);\")",
+      "Bash(node __debug_overlay.js)",
+      "Bash(node __verify_fix.js)"
+    ]
+  }
+}

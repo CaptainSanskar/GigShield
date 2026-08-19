@@ -1,0 +1,196 @@
+# Zepto and Its Gig Workforce: A Comprehensive Documentary Review
+
+**Scope:** This report compiles and analyzes publicly available contracts, policies, onboarding/legal documents, government filings, litigation, and independent research bearing on the relationship between Zepto (operated by KiranaKart Technologies Pvt. Ltd. and Zepto Marketplace Pvt. Ltd.) and its delivery workforce ("Zeptons"). Research is current as of **26 July 2026**.
+
+**Important caveat on availability:** Zepto, like other Indian quick-commerce platforms, does not publish a single consolidated "gig worker policy manual." Most binding terms live in the in-app **Service Agreement** delivery partners accept at onboarding, supplemented by an unpublished internal Payout Scheme, internal SOPs, and training content inside the Partner App — none of which are independently downloadable outside the app flow. Insurance and wage figures are known mainly through company statements to press/labour departments rather than a standalone published insurance policy. Where a document is genuinely not public, this is flagged in the table.
+
+---
+
+## 1. Core Contractual Documents (Zepto ↔ Delivery Partner)
+
+### 1.1 Service Agreement for Pick-Up and Delivery ("Zepton Agreement")
+This is the operative contract between a delivery partner and **KiranaKart Technologies Private Limited** (trading as Zepto), accepted electronically ("I Accept") or by first use of the Partner App. Key terms:
+
+- **Classification:** Explicitly a "contract for service," principal-to-principal, non-exclusive. Clause 3.1.1 states the Zepton "is neither an employee of the vendor or Us" and bears responsibility for damages as an independent service provider.
+- **Payment (Service Fees):** Paid weekly/periodically, calculated from distance, time, demand, traffic, weather and customer rating (Clause 2.1.2); tips are passed through as a "pure agent" (2.1.9); payment queries must be raised within 48 hours (2.1.6).
+- **Onboarding charges:** Zepto may charge onboarding/training fees, a "quality conservation fee" for damaged branded merchandise, and a **refundable security deposit**, all deductible from payouts (Clause 2.2).
+- **Suspension/termination:** Either party may end the agreement at will without a notice period (5.2.1); Zepto may immediately terminate for breach, non-compliance, or "unethical practices" (5.2.2); non-response after stoppage is treated as "Abandoned," triggering account suspension and forfeiture/recovery processing, with the security deposit refunded only after 60 days if no dues are outstanding (5.2.3–5.2.5).
+- **Deductions on exit:** Table in Clause 5.4 — uncollected COD cash, unreturned branded merchandise cost, training/verification costs, and other losses caused by breach.
+- **Annexure 1 ("Do's and Don'ts"):** Requires self-purchased vehicle insurance and personal accidental/health insurance (item 10), helmet and traffic-rule compliance, hygiene/behaviour rules, alcohol/tobacco delivery age-verification protocols, a harassment-complaint process, and a bar on inciting disruption at client premises.
+- **Annexure 2 (Payout Scheme):** Confirms the actual payout slabs/incentives are communicated separately "from time to time" (i.e., not fixed in the contract itself) and sets out deduction rules for lost/stolen/mismatched orders.
+- **Dispute resolution:** Courts of Mumbai have exclusive jurisdiction (6.6.1).
+
+### 1.2 Payout Scheme / Incentive Schedule
+Referenced throughout the Service Agreement as a living document "communicated from time to time" via the Partner App — this is **not independently published**; third-party aggregator/recruiter blogs report indicative figures (₹10,000–₹60,000/month, joining bonuses, per-order and peak-hour incentives) but these are unofficial and unverifiable against Zepto's own text.
+
+### 1.3 Delivery Service Provider (Vendor) Arrangements
+The Service Agreement contemplates that some Zeptons are sourced and paid through third-party "Delivery Service Providers/Vendors" rather than directly by Zepto (Clause 1.1, "Important Note"), meaning a subset of the workforce is contractually two steps removed from Zepto itself — relevant to the "who is the employer" debate discussed in Section 5.
+
+---
+
+## 2. General Platform Legal Documents Referencing Delivery Partners
+
+| Document | Relevance to delivery partners |
+|---|---|
+| **Terms of Use** (zeptonow.com, v1.5, 18 Dec 2024) | Bars discrimination by users against "third-party delivery service providers" (Clause 2.2); disclaims Zepto's liability for delivery timing; sets out the Grievance Officer mechanism under IT Rules 2000 and Consumer Protection (E-Commerce) Rules 2020. |
+| **Privacy Policy** (v1.1, 28 Jul 2022, KiranaKart Technologies) | Governs collection/use of Personal and Sensitive Personal Information; explicitly contemplates disclosure of information "to third party vendors, **delivery partners**..."; data may be stored outside India (AWS); names a Grievance Officer (Panduranga Acharya) under the IT Act. |
+| **Responsible Disclosure Policy** | Security-vulnerability reporting channel; not worker-specific but part of the same legal document set. |
+
+---
+
+## 3. Onboarding, Training, and Background Verification
+
+- **KYC/eligibility:** Under Clause 4.1 of the Service Agreement, a Zepton must be an adult Indian resident, contract-competent under the Indian Contract Act 1872, without pending criminal cases, and must submit PAN, ID/address proof and bank details; failure to furnish PAN triggers higher TDS under Sections 206AA/206AB of the Income Tax Act.
+- **Training:** Onboarding/training sessions are mandated (Clause 2.2.1) but the training curriculum itself (handling fragile items, "10-minute discipline," safety protocols) is delivered inside the Partner App and is **not a public document**; descriptions available only via third-party recruitment blogs.
+- **Background verification:** Referenced in the agreement ("meet Our representatives for Your background verification," Clause 4.1.2) but the vendor/process/checklist is **not publicly disclosed**.
+
+---
+
+## 4. Insurance, Payment, and Incentive Policies
+
+No standalone, downloadable "insurance policy" document for delivery partners is public. What is publicly known comes from company statements:
+
+- **Group personal accident + health cover:** Zepto has stated (Jan 2026, in response to a Hyderabad rider's death) that active delivery partners are covered by a group insurance programme of **up to ₹10 lakh accidental death cover and ₹1 lakh health/inpatient cover**, at no cost to the worker.
+- **Contractual insurance obligation on the worker:** Separately, Annexure 1 (item 10) of the Service Agreement requires the Zepton to **purchase their own** personal accidental-death and health insurance at their own cost — i.e., the contract text places the primary insurance obligation on the worker, while company statements describe a group scheme layered on top. This dual structure is a point of ambiguity/criticism (see Section 5).
+- **Fairwork India Ratings (2022–2024)** independently credited Zepto with providing accident insurance at no additional cost and income-loss compensation for non-accident medical absence — among the minority of platforms to score this point.
+- **Ex-gratia/compensation payments:** In a 2022 Delhi hit-and-run death of an 18-year-old Zepton, Zepto announced ₹10 lakh in financial aid plus an ₹8 lakh insurance grant to the family (case-specific, not a standing published policy).
+- **Payout transparency dispute:** In a July 2025 letter to the Telangana Labour Department, Zepto stated riders earn ₹100–120/hour and payouts are transparent; the Telangana Gig and Platform Workers' Union (TGPWU) countered that per-delivery rates had fallen to ₹10–15 (from ~₹35), with no guaranteed minimum income — a direct factual dispute between the company and a registered union, unresolved as of this writing.
+
+---
+
+## 5. Suspension, Deactivation, and Grievance Mechanisms
+
+### 5.1 Contractual basis (company-controlled)
+- Temporary suspension is permitted if Zepto "suspects" breach of law or the Do's/Don'ts (Clause 5.1.1(ii)) — a low, largely unilateral threshold with no defined notice or appeal step in the contract text itself.
+- Harassment complaints against a Zepton trigger an internal investigation (Annexure 1, item 22), but the investigation/appeal process is not detailed publicly.
+- Unions (TGPWU, IFAT, KAWU) have repeatedly alleged **"arbitrary ID blocking"/deactivation without transparent reasons or appeal**, citing this as a central grievance in the December 2025–January 2026 nationwide strikes.
+
+### 5.2 Statutory grievance mechanisms now overlaid by state law
+- **Telangana Bill (2025):** Proposes a **mandatory 7-day notice period before deactivation**, except in safety-related cases — the most protective standard proposed so far, not yet in force as an Act at time of writing (still at Cabinet/Assembly stage per most recent reporting).
+- **Karnataka Act, 2025 (Act No. 72 of 2025) + Rules (notified 19–20 Nov 2025):** Requires aggregators to set up **Internal Dispute Resolution Committees**, publish grievance-system/termination/insurance disclosures in Kannada, English and other Schedule-8 languages, appoint a state Grievance Redressal Officer under Sakala timelines, and follow the POSH Act, 2013 for harassment complaints. Zepto (along with Swiggy, Zomato/Eternal, Urban Company) is **challenging these very obligations** in the Karnataka High Court (Section 6).
+- **Rajasthan Act, 2023:** Gives a registered gig worker the right to petition a designated grievance office (including online) over entitlements, payments, and benefits.
+
+### 5.3 General e-commerce/IT-law grievance channel
+The platform-wide Grievance Officer (support@zeptonow.com / legal@zeptonow.com; 48-hour acknowledgment, 30-day resolution) is designed primarily for **customer** grievances under IT Rules/Consumer Protection (E-Commerce) Rules 2020; it is not a dedicated worker grievance channel, which is a gap flagged by unions and by the Karnataka Act's new Internal Dispute Resolution Committee requirement.
+
+---
+
+## 6. Litigation and Court Cases
+
+| Case | Court / Status | Relevance to Zepto |
+|---|---|---|
+| **Internet and Mobile Association of India (IAMAI) & Ors. v. State of Karnataka & Ors.** (writ petition filed 27 June 2026) | Karnataka High Court, Justice M. Nagaprasanna. Interim order **3 July 2026**: no stay on the Karnataka Gig Workers Act, but petitioners (incl. Zepto) ordered to deposit Q2 welfare fee with the court registry; matter posted for further hearing **14 August 2026**. | Zepto is a **named petitioner**, jointly with IAMAI, Eternal (Zomato), Swiggy, Urban Company and Valmo, challenging the Karnataka Platform-Based Gig Workers (Social Security and Welfare) Act, 2025 as unconstitutional/repugnant to the central Code on Social Security. Also seeks quashing of the notification constituting the Welfare Board and the Internal Dispute Resolution Committee directive. |
+| **The Indian Federation of App-Based Transport Workers (IFAT) v. Union of India & Ors.** | Supreme Court of India; notice issued 13 Dec 2021; pending. | Seeks recognition of gig/platform workers as "unorganised workers" under the Unorganised Workers' Social Security Act, 2008, and constitutional recognition of a right to social security. **Original respondents were Ola, Uber, Swiggy and Zomato — Zepto was not a named party** (Zepto was newly founded in 2021), but the case is the foundational precedent shaping the sector-wide legal landscape Zepto now operates in, and its eventual ruling would likely bind Zepto as an "aggregator" under the Code on Social Security. |
+| **TGPWU formal complaint to Telangana Additional Commissioner of Labour** (mid-2025) | Administrative complaint, not litigation; addressed to the Labour Department and Zepto's CEO. | Alleges wage cuts, absence of ESI/PF/health/accident coverage, unsafe 10–15 min delivery windows, arbitrary fines/suspensions, and lack of basic dark-store facilities. Zepto responded in writing disputing the figures. No public order/adjudication located as of this report. |
+| **Hyderabad rider death — Mehdipatnam accident (5 Jan 2026)** | Police investigation (Mehdipatnam PS); no court filing identified. | Zepto publicly disputed that the deceased, Abhishek, was its delivery partner, citing facial-recognition/CCTV verification; the Gig Workers' Union/TGPWU disputed this and demanded compensation; the union also invoked the Workmen's Compensation Act as the appropriate statutory basis for a claim. |
+
+**Note on scope:** No judgment, tribunal award, or reported labour-court case naming Zepto specifically as a respondent on an individual worker's wrongful-termination or wage claim was found in public records as of this report; disputes at that level appear to be handled informally, through union-mediated complaints to labour departments, or remain unlitigated.
+
+---
+
+## 7. Central and State Regulatory/Statutory Framework
+
+### 7.1 Central law
+- **Code on Social Security, 2020 (Act No. 36 of 2020)** — in force in its entirety from **21 November 2025** (notification, with a corrigendum dated 19 December 2025), repealing 29 prior central labour laws. Chapter IX (Sections 113–114) is the first Indian statute to define "gig worker," "platform worker," and "aggregator," and mandates a National Social Security Board, a Central Social Security Fund, and an **aggregator contribution of 1–2% of annual turnover, capped at 5% of amounts paid to gig/platform workers**.
+- **Social Security (Central) Rules, 2026** — notified 8 May 2026; require aggregators to submit gig/platform worker data via API/electronic systems within 45 days.
+- **e-Shram Aggregator Module** — launched 12 Dec 2024; Labour Ministry set a **21 June 2026** deadline for full aggregator/worker onboarding; Zepto is reported among the **15 aggregators already onboarded** (with Zomato, Swiggy, Blinkit, Uber, Ola, Rapido, Amazon, Urban Company, Porter) ahead of the deadline.
+
+### 7.2 State laws
+| Law | Status | Key obligations on Zepto as an "aggregator" |
+|---|---|---|
+| **Rajasthan Platform Based Gig Workers (Registration and Welfare) Act, 2023** | First such state law in India; in force. | Register with the state Welfare Board within 60 days of commencement; share worker database; pay a welfare cess of 1–2% of transaction value into a state fund; support worker grievance petitions. |
+| **Karnataka Platform Based Gig Workers (Social Security and Welfare) Act, 2025** (Act No. 72 of 2025) | Notified 12 Sept 2025 (deemed effective 30 May 2025); **Rules notified 19–20 Nov 2025**; **currently under constitutional challenge by Zepto and peers** (Section 6). | Welfare fee of ₹0.50–₹1 per ride/order tier (per court reporting); Welfare Board registration; Internal Dispute Resolution Committees; multilingual disclosure of grievance, insurance, termination, and welfare-fee-deduction terms; POSH Act compliance for harassment complaints. |
+| **Telangana Gig and Platform Workers (Registration, Social Security and Welfare) Act/Bill, 2025** | Cabinet-approved Nov 2025; tabled for the Budget session; the most protective draft framework (7-day deactivation notice, algorithmic-transparency rights) — **not yet confirmed as fully in force** at time of writing. | Aggregator registration within 45–60 days; worker database-sharing; welfare fund contributions; penalties up to ₹2 lakh/1-year imprisonment for non-compliance (per earlier drafts; final Bill softened penalties to fines only). |
+
+---
+
+## 8. Government/Regulatory Filings Disclosing Gig-Workforce Information
+
+- **Updated Draft Red Herring Prospectus (UDRHP-I)**, filed with SEBI **8 June 2026** (Zepto Limited, ahead of its planned July 2026 IPO): discloses reliance on "a large network of gig workers," an in-house logistics platform for route/shift/earnings management, over **2.3 million average daily orders** (Q4 FY26), and lists the **Code on Social Security's potential reclassification of delivery partners as employees** as a named IPO risk factor (health insurance, disability and life-insurance cost exposure if reclassified).
+- **Ministry of Corporate Affairs (MCA) records:** Zepto's delivery-partner contract is executed by **KiranaKart Technologies Private Limited**; the consumer-facing platform is operated by **Zepto Marketplace Private Limited** (CIN U63999KA2024PTC194234, incorporated 22 Oct 2024, Bengaluru).
+- **Labour Ministry communications:** The 1 June 2026 directive setting the e-Shram onboarding deadline, and the January 2026 closed-door meeting between Labour Minister Mansukh Mandaviya and Zepto/Blinkit/Swiggy executives that led to the scrapping of "10-minute delivery" branding, are government-side records of regulatory engagement rather than Zepto filings per se.
+
+---
+
+## 9. Independent Third-Party Assessments
+
+### 9.1 Fairwork India Ratings (CITAPP/IIIT-Bangalore + Oxford Internet Institute)
+Annual since 2019; Zepto has been scored every year since inclusion. In the latest published edition (**2024, 6th annual report**), out of 10 possible points and 11 platforms assessed:
+- Zepto was among the platforms (with bigbasket, Swiggy, Urban Company, Zomato) credited with **Fair Conditions** — safety equipment/training plus no-cost accident insurance and income-loss compensation.
+- Zepto also scored on the first **Fair Contracts** point (accessible/comprehensible contracts, data-protection protocols) and the second (change-notification clause, liability-sharing for app malfunctions, Code of Conduct for sub-contractors).
+- No platform, including Zepto, scored on **Fair Pay** (no committed local living wage) or **Fair Representation** (no evidenced recognition of a collective worker body/union) in any year 2022–2024.
+- No India-specific 2025 edition was identified as of this report; the 2024 report remains the latest.
+
+### 9.2 Business & Human Rights Resource Centre (BHRRC)
+Tracks Fairwork findings and hosts the July 2025 TGPWU wage-cut complaint against Zepto with Zepto's rebuttal, under its "Lawsuits & regulatory action" / "Gig Economy" tracker.
+
+### 9.3 Media/labour-safety reporting
+British Safety Council India, The Logical Indian, Deccan Herald, MediaNama, LiveLaw, Storyboard18 and others have provided ongoing coverage of the Karnataka litigation, the Hyderabad and Delhi fatalities, and the December 2025–January 2026 strikes (see Section 10).
+
+---
+
+## 10. Chronology of Labour Disputes, Strikes, and Safety Incidents (2022–2026)
+
+| Date | Event |
+|---|---|
+| **May 2022** | 18-year-old Zepton (Karan) dies in a Delhi hit-and-run; Zepto announces ₹10 lakh aid + ₹8 lakh insurance grant to family. |
+| **2021–ongoing** | IFAT's Supreme Court PIL on gig-worker social security proceeds (Zepto not an original party). |
+| **2023** | Rajasthan enacts India's first state gig-worker welfare law. |
+| **Sept 2024** | Labour Ministry issues advisory/SOP for aggregator/worker e-Shram onboarding. |
+| **July 2025** | Hyderabad-based Zepto delivery workers strike over alleged wage cuts (₹35→₹10-15/order), unsafe conditions, and lack of grievance redressal; TGPWU writes to Telangana Labour Department and Zepto's CEO; Zepto disputes the claims in writing. |
+| **Nov 2025** | Telangana Cabinet approves Gig and Platform Workers Bill, 2025; Karnataka Gig Workers Rules notified (19–20 Nov). |
+| **21 Nov 2025** | Code on Social Security, 2020 (and the other three Labour Codes) brought fully into force nationally. |
+| **25 & 31 Dec 2025** | Nationwide flash strikes/log-off protests by IFAT, TGPWU, KAWU and UFDPU across Zomato, Swiggy, Zepto, Blinkit, Amazon and Flipkart — demanding an end to "10-minute" delivery targets, arbitrary ID-blocking, and for comprehensive social security; unions estimate ~200,000 participating workers; some platforms allegedly offered inflated holiday incentives or deployed security to discourage the strike. |
+| **5 Jan 2026** | Hyderabad rider Abhishek dies in a road accident; police initially identify him as a Zepto rider; Zepto disputes this via facial-recognition/CCTV checks; Gig Workers' Union demands compensation under the Workmen's Compensation Act. |
+| **13 Jan 2026** | Following Labour Minister Mansukh Mandaviya's meetings with Blinkit/Swiggy/Zepto/Flipkart executives, platforms begin dropping "10-minute delivery" branding/marketing. |
+| **Feb–Mar 2026** | Telangana government prepares to table its Gig and Platform Workers Bill in the Budget session. |
+| **8 May 2026** | Social Security (Central) Rules, 2026 notified, operationalising aggregator data-sharing duties. |
+| **1–21 June 2026** | Labour Ministry sets, and largely meets, its e-Shram aggregator onboarding deadline; Zepto reported as already onboarded. |
+| **27 June–3 July 2026** | IAMAI, Zepto, Swiggy, Eternal, Urban Company, Valmo file and litigate their constitutional challenge to the Karnataka Gig Workers Act at the Karnataka High Court; interim order requires welfare-fee deposit with the court registry pending the 14 August 2026 hearing. |
+| **8 June 2026** | Zepto files its Updated DRHP with SEBI, disclosing gig-workforce-related IPO risk factors. |
+
+---
+
+## 11. Master Document Table
+
+| # | Document / Policy | Description | Latest Version / Date | Official Source | Direct Link | Availability |
+|---|---|---|---|---|---|---|
+| 1 | **Service Agreement for Pick-Up and Delivery** ("Zepton Agreement," incl. Annexure 1 Do's & Don'ts and Annexure 2 Payout Scheme framework) | Core contract between Zepto (KiranaKart Technologies Pvt. Ltd.) and delivery partners; covers services, pay, eligibility, suspension/termination, deductions, data use, dispute resolution | Undated on page; accepted at onboarding/on Partner App use | zepto.com | https://www.zepto.com/s/de-agreement | Public (webpage) |
+| 2 | **Payout Scheme / incentive schedule** (referenced in Annexure 2) | Actual pay slabs, surge/incentive rules; stated to be "communicated from time to time" via Partner App | Not versioned publicly | Zepto Partner App (in-app only) | Not available | Not Public |
+| 3 | **Zepto Terms of Use** | General platform T&Cs; grievance-redressal mechanism; non-discrimination clause covering delivery service providers | v1.5, 18 Dec 2024 | zeptonow.com | https://zepto-landing-page.webflow.io/terms-of-service (mirrors zeptonow.com/s/terms-of-service) | Public |
+| 4 | **Zepto Privacy Policy** | Governs collection, use, sharing (incl. with delivery partners/third parties) and storage of user/partner data | v1.1, 28 Jul 2022 | zeptonow.com | https://zepto-landing-page.webflow.io/privacy-policy (mirrors zeptonow.com/s/privacy-policy) | Public |
+| 5 | **Responsible Disclosure Policy** | Security-vulnerability reporting channel | Undated | zeptonow.com | https://www.zeptonow.com/s/responsible-disclosure-policy | Public |
+| 6 | **Onboarding / training curriculum** (fragile-item handling, safety, "10-minute discipline") | In-app training modules delivered during onboarding | Not versioned | Zepto Partner App | Not available | Not Public |
+| 7 | **Background verification process/criteria** | KYC and criminal-record/background checks referenced in Service Agreement Clause 4.1 | Not versioned | Not published | Not available | Not Public |
+| 8 | **Group personal accident & health insurance scheme** (₹10 lakh accidental death / ₹1 lakh health, as described by Zepto) | Company-provided group cover for active delivery partners | Referenced in Jan 2026 company statement | Zepto press statements (X/social media, media quotes) | No standalone policy document found; see e.g. https://www.storyboard18.com/amp/brand-marketing/zepto-denies-link-to-hyderabad-rider-killed-in-crash-says-victim-was-not-a-delivery-partner-87444.htm | Not Public (policy document itself); company statement is public |
+| 9 | **Delivery Service Provider / Vendor engagement terms** | Sub-contracted arrangement for Zeptons sourced via third-party vendors | Referenced in Service Agreement Clause 1.1 | Not published separately | Not available | Not Public |
+| 10 | **Code on Social Security, 2020** (Act No. 36 of 2020), incl. Chapter IX (Ss.113–114) | Central law defining "gig worker"/"platform worker"/"aggregator"; mandates National Social Security Board, Central Fund, aggregator levy (1–2% of turnover, capped at 5% of worker payments) | In force in entirety from 21 Nov 2025 (corrigendum 19 Dec 2025) | India Code (Ministry of Law & Justice) | https://www.indiacode.nic.in/bitstream/123456789/16823/1/aA2020-36.pdf | Public |
+| 11 | **Social Security (Central) Rules, 2026** | Operationalises aggregator data-submission duties (45-day API/electronic reporting) | Notified 8 May 2026 | Ministry of Labour & Employment | Not separately located as a single official PDF in this research; referenced via secondary legal-industry reporting (e.g., Tribune, ScConline) | Public (via Gazette, not directly retrieved) |
+| 12 | **e-Shram Aggregator Module / SOP for aggregator onboarding** | Standard operating procedure for aggregator/platform-worker registration on e-Shram; Zepto listed as onboarded | Advisory 16 Sept 2024; Aggregator Module 12 Dec 2024; deadline 21 June 2026 | Ministry of Labour & Employment / eshram.gov.in | https://eshram.gov.in (advisory summarised at https://www.lexology.com/library/detail.aspx?g=3587b0d5-1314-4bb2-9fae-232bf88c5643) | Public |
+| 13 | **Rajasthan Platform Based Gig Workers (Registration and Welfare) Act, 2023** | First Indian state gig-worker welfare law; welfare board, cess, registration, grievance petition right | Act, 14 Sept 2023 (Gazette) | Government of Rajasthan / PRS Legislative Research | https://prsindia.org/files/bills_acts/acts_states/rajasthan/2023/Act29of2023Rajasthan.pdf | Public |
+| 14 | **Karnataka Platform Based Gig Workers (Social Security and Welfare) Act, 2025** (Karnataka Act No. 72 of 2025) | Welfare board, welfare fee, Internal Dispute Resolution Committees, disclosure duties; **currently challenged by Zepto** in Karnataka HC | Notified 12 Sept 2025 (deemed effective 30 May 2025) | Government of Karnataka / PRS Legislative Research | https://prsindia.org/files/bills_acts/acts_states/karnataka/2025/Act72of2025KA.pdf | Public |
+| 15 | **Karnataka Platform Based Gig Workers (Social Security and Welfare) Rules, 2025** | Operationalises registration, welfare-fee reconciliation, grievance handling, POSH Act compliance, multilingual disclosure duties | Notified 19–20 Nov 2025 | Government of Karnataka | https://www.comply360.in/labor-law-library/wp-content/uploads/2025/11/Notification-of-the-Karnataka-Platform-Based-Gig-Workers-Social-Security-and-Welfare-Rules-2025-1-1.pdf | Public |
+| 16 | **Telangana Gig and Platform Workers (Registration, Social Security and Welfare) Bill/Act, 2025** | Worker database-sharing, welfare board, proposed 7-day deactivation notice, algorithmic-transparency rights | Cabinet-approved Nov 2025; tabled Budget session 2026; final enactment status evolving | Government of Telangana / PRS Legislative Research | https://prsindia.org/bills/states/the-draft-telangana-gig-and-platform-workers-registration-social-security-and-welfare-bill-2025 | Public (as Bill/draft; final Act text not independently confirmed as separately gazetted at time of writing) |
+| 17 | **IAMAI & Ors. v. State of Karnataka & Ors.** — writ petition and Karnataka HC interim order | Constitutional challenge (repugnancy) to the Karnataka Gig Workers Act by Zepto, Swiggy, Eternal, Urban Company, Valmo, IAMAI | Petition filed 27 Jun 2026; interim order 3 Jul 2026; next hearing 14 Aug 2026 | Karnataka High Court | https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-interim-order-challenge-platform-gig-workers-act-539865 | Public (order reporting; certified copy would sit with the Court registry) |
+| 18 | **IFAT v. Union of India & Ors.** — Supreme Court PIL on gig-worker social security | Foundational sectoral litigation on gig-worker classification/social security (Ola, Uber, Swiggy, Zomato as original respondents; Zepto not an original party) | Notice issued 13 Dec 2021; pending | Supreme Court of India | https://www.scobserver.in/cases/gig-workers-access-to-social-security-the-indian-federation-of-app-based-transport-workers-ifat-v-union-of-india/ | Public (case tracker; primary court filings not independently retrieved) |
+| 19 | **TGPWU complaint letter to Telangana Additional Commissioner of Labour / Zepto CEO** (mid-2025) | Alleges wage cuts, missing ESI/PF/health/accident cover, unsafe delivery windows, inadequate dark-store facilities | c. July 2025 | Telangana Gig and Platform Workers' Union; reported by British Safety Council India / Business & Human Rights Resource Centre | https://www.britsafe.in/safety-management-news/2025/strike-by-app-based-workers-in-hyderabad-highlights-ongoing-battle-for-better-work-rights ; https://www.business-humanrights.org/en/latest-news/india-telangana-gig-workers-union-alleges-wage-cuts-and-exploitation-in-complaint-against-zepto-incl-co-response/ | Public (secondary reporting; original letter not independently located as a standalone document) |
+| 20 | **Zepto's written response to TGPWU/Telangana Labour Dept.** | Disputes union's wage-cut and condition allegations; cites ₹100–120/hour earnings and insurance provisions | c. July 2025 | Referenced in press coverage (letter itself not published in full) | See link at row 19 | Not Public (full letter text) |
+| 21 | **Zepto Limited — Updated Draft Red Herring Prospectus (UDRHP-I)** | SEBI IPO filing; gig-workforce reliance, logistics-platform description, Code on Social Security reclassification risk factor | Filed 8 June 2026 | SEBI / Registrar of Companies (via lead managers) | https://www.axiscapital.co.in/contents/Zepto%20Limited%20-%20UDRHP-I-1780938548.pdf | Public |
+| 22 | **MCA/RoC corporate filings** — KiranaKart Technologies Pvt. Ltd. and Zepto Marketplace Pvt. Ltd. | Corporate registration, CIN, registered office, and (on paid MCA access) annual returns/financials | Zepto Marketplace Pvt Ltd incorporated 22 Oct 2024; ongoing filings | Ministry of Corporate Affairs (mca.gov.in) | https://www.mca.gov.in (company search); summarised at https://www.indiafilings.com/search/zepto-marketplace-private-limited-cin-U63999KA2024PTC194234 | Public (MCA portal; full annual filings require paid MCA fetch) |
+| 23 | **Fairwork India Ratings 2024: Labour Standards in the Platform Economy** (6th annual report) | Independent five-principle scoring (Fair Pay/Conditions/Contracts/Management/Representation) of 11 Indian platforms incl. Zepto | Released Oct 2024 (latest edition as of this report) | Fairwork Project (CITAPP/IIIT-Bangalore + Oxford Internet Institute) | https://fair.work/wp-content/uploads/sites/17/2024/10/Fairwork_India_Report_2024.pdf | Public |
+| 24 | **Fairwork India Ratings 2023** (5th annual report) | Prior-year scoring; also covers Zepto | Released Nov 2023 | Fairwork Project / CITAPP | https://citapp.iiitb.ac.in/wp-content/uploads/2023/11/Fairwork-India-2023-report.pdf | Public |
+| 25 | **BHRRC tracker entries on Zepto** (Fairwork responses; TGPWU wage-cut complaint) | Aggregated human-rights/labour tracking, incl. company responses/non-responses | Ongoing, updated through 2025–2026 | Business & Human Rights Resource Centre | https://www.business-humanrights.org/en/latest-news/india-telangana-gig-workers-union-alleges-wage-cuts-and-exploitation-in-complaint-against-zepto-incl-co-response/ | Public |
+| 26 | **Labour Ministry directive on quick-commerce delivery timelines / "10-minute delivery" rollback** | Government intervention following Dec 2025–Jan 2026 strikes; led to Zepto/Blinkit/Swiggy dropping fixed-time branding | Meetings/reports c. 13 Jan 2026 | Ministry of Labour & Employment (reported via press, no single published circular located) | https://www.newsonair.gov.in/delivery-aggregators-agree-to-drop-10-minute-delivery-deadline-after-government-intervention-sources | Public (news reporting of the government action; a discrete official circular was not independently located) |
+
+---
+
+## 12. Key Gaps and Analytical Notes
+
+1. **No unified public "gig worker policy":** Unlike a conventional employment handbook, Zepto's worker-facing terms are split across the Service Agreement (legal baseline), an unpublished Payout Scheme (economics), in-app training (operational conduct), and ad hoc company statements to press/labour departments (insurance/wage claims) — making independent verification of any single wage or insurance figure difficult.
+2. **Insurance ambiguity:** The Service Agreement text (Annexure 1, item 10) places the insurance-purchase obligation on the worker, while Zepto's public statements describe a company-funded group scheme — these two representations have not been reconciled in any single published document.
+3. **Contested facts, not just contested law:** The Telangana wage-rate dispute (₹35 vs ₹10–15 per order) and the Hyderabad "was he our rider?" dispute show that even basic factual questions about the workforce are litigated in public between Zepto and unions, rather than settled by an audited, independent third party.
+4. **Regulatory moment:** As of mid-2026, Zepto sits at the intersection of (a) a national Code on Social Security newly in force, (b) at least three overlapping state gig-worker welfare laws at different stages of enactment, (c) an active constitutional challenge it has personally filed against one of those state laws, and (d) an SEBI IPO filing that names this same regulatory uncertainty as a material risk to investors — making this an unusually dynamic area to monitor going forward.
+
+---
+
+*Compiled from publicly accessible webpages, court-reporting outlets, legislative repositories (PRS India, India Code), regulatory filings (SEBI/MCA), and independent labour-standards research (Fairwork, BHRRC) as of 26 July 2026. Documents marked "Not Public" were referenced in the Service Agreement or in secondary reporting but could not be independently located as standalone, retrievable files.*

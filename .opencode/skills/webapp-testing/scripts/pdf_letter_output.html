@@ -1,0 +1,68 @@
+<html><head>
+<meta charset="utf-8">
+<style>
+  @page { size: A4; margin: 18mm 20mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #1a1a1a;
+    background: #fff;
+    line-height: 1.55;
+    -webkit-print-color-adjust: exact;
+  }
+  .sheet {
+    max-width: 210mm;
+    margin: 0 auto;
+    padding: 40px 44px 32px;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+  .letterhead {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 2px solid #111;
+    padding-bottom: 10px;
+    margin-bottom: 28px;
+  }
+  .brand { font-size: 19px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; }
+  .date { font-size: 13px; color: #444; font-style: italic; }
+  .recipient { font-size: 14.5px; margin-bottom: 20px; color: #222; }
+  .recipient b { font-weight: 600; }
+  .subject {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 13px;
+    margin-bottom: 22px;
+    color: #333;
+  }
+  .body p { font-size: 15px; margin-bottom: 14px; text-align: left; }
+  .footer {
+    margin-top: 32px;
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
+    font-size: 11px;
+    color: #888;
+    font-style: italic;
+  }
+  @media print {
+    .sheet { box-shadow: none; border: none; padding: 0; }
+    body { background: #fff; }
+  }
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="letterhead">
+      <span class="brand">Gig Shield</span>
+      <span class="date">8/16/2026</span>
+    </div>
+    <div class="recipient">To: <b>[Recipient email]</b></div>
+    <div class="subject">Subject: Account Suspension Appeal</div>
+    <div class="body"><p>To: delivery-partner@zomato.com</p><p>My account was suspended on January 15, 2026. I was never given a proper reason.</p><p>In 2,300+ deliveries I held a 4.6 rating. This suspension is unwarranted and based on a single disputed complaint from January 12.</p><p>I need my account reinstated immediately. I expect a written explanation and full restoration within 7 days.</p><p>This matter requires urgent attention.</p></div>
+    <div class="footer">AI-generated draft. Review before sending. Not a substitute for legal advice.</div>
+  </div>
+
+</body></html>

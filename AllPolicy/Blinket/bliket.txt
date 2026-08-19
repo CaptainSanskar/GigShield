@@ -1,0 +1,179 @@
+Here is the complete **BLINKIT GIG WORKER** legal document repository — all direct PDF links and essential documents in one table.
+
+---
+
+## 🔥 BLINKIT GIG WORKER — COMPLETE LEGAL DOCUMENT REPOSITORY
+
+---
+
+## 📄 ALL DIRECT PDF DOWNLOAD LINKS
+
+| # | Document | What It Contains | Direct PDF Link |
+|---|----------|---------------|----------------|
+| 1 | **Blinkit Delivery Partner T&Cs (Scribd — June 2026)** | Full contract — independent contractor clause, termination, payment, liability, indemnity, inactivity policy | [📄 View on Scribd](https://www.scribd.com/document/805712158/English-Agreement) |
+| 2 | **Blinkit Delivery Partner T&Cs (Scribd — May 2026)** | Alternative version — onboarding fee, security deposit, gig system, medal tiers, insurance | [📄 View on Scribd](https://www.scribd.com/document/736456424/english-agreement) |
+| 3 | **Blinkit Bistro Terms of Use (Web)** | Customer-facing terms with delivery partner provisions — "independent contractors," liability shield, surge pricing, termination | [Web Only](https://bistro.blinkit.com/terms-of-use) |
+| 4 | **Zomato/Blinkit Delivery Partner T&Cs (Runnr.in)** | Shared platform terms — Zomato and Blinkit use same backend; full contract with all clauses | [📄 Download PDF](https://rr-driver-app-images.s3.ap-southeast-1.amazonaws.com/driver_agreements/delivery/v1/english_agreement.pdf) |
+| 5 | **Blinkit IPO / Zomato RHP (July 2021)** | Zomato's IPO filing — Blinkit acquisition disclosed, delivery partner risks, financial data | [📄 Download PDF](https://www.bseindia.com/downloads/ipo/Zomato_RHP_070720212008.pdf) |
+| 6 | **Zomato BRSR FY2024** | Regulatory filing — Blinkit delivery partner data, worker training, insurance payouts ₹52.9 crore | [📄 Download PDF](https://bsmedia.business-standard.com/_media/bs/data/announcements/bse/06082024/5363cca1-0b0c-4dd0-88b1-ba45d9d45626.pdf) |
+| 7 | **Zomato Health & Safety Report (FY2024)** | Insurance details — ₹10L death cover, ₹1L medical, loss of pay ₹525/day, maternity ₹40K, ABHA ID initiative | [📄 Download PDF](https://b.zmtcdn.com/data/file_assets/93720629bed5214e067c1a3a7f4362fb1743054722.pdf) |
+| 8 | **Code on Social Security, 2020** | Central law — gig worker definition, aggregator obligations, 1–2% contribution | [📄 Download](https://www.indiacode.nic.in/bitstream/123456789/16823/1/aA2020-36.pdf) |
+| 9 | **Rajasthan Gig Workers Act, 2023** | State law — registration, welfare board, welfare fee, penalties | [📄 Download](https://prsindia.org/files/bills_acts/acts_states/rajasthan/2023/Act29of2023Rajasthan.pdf) |
+| 10 | **ILO India Gig Economy Report** | Comprehensive analysis — Blinkit, Zomato, Swiggy, Uber, Ola — legal framework, strikes, social security | [📄 Download](https://www.ilo.org/sites/default/files/2026-03/ILO%20Platform%20workers%20and%20EBMOs%20India%20Report_3%20April%20%28LIGHT%20PDF%29_Edited%2023022026.pdf) |
+| 11 | **NLS Academic Paper — Gig Worker Social Security** | Contract analysis, employment classification, international precedents | [📄 Download](https://www.nls.ac.in/wp-content/uploads/2023/04/OCCASIONAL-PAPER-SERIES-13.pdf) |
+| 12 | **IJIRT Comparative Study — Zomato/Swiggy/Blinkit Compliance** | Platform compliance analysis, Social Security Code gaps | [📄 View](https://ijirt.org/article?manuscript=187068) |
+| 13 | **Business & Human Rights Resource Centre Report** | Blinkit accused of retaliating against gig workers — blocking IDs after protest, forced agreements | [Web Only](https://www.business-humanrights.org/en/latest-news/india-blinkit-accused-of-retaliating-against-gig-workers-by-blocking-ids-after-protest-over-wages-and-forced-work-hours/) |
+
+---
+
+## ⚡ THE BIGGEST WEAPONS FOR BLINKIT GIG WORKERS
+
+### 1. **Blinkit Retaliation Report (Business & Human Rights Resource Centre, May 2025)**
+- Blinkit **BLOCKED worker IDs** after Varanasi protest over wages
+- Forced workers to sign **agreements with NO company letterhead** to unblock IDs
+- Agreement allowed Blinkit to "take any action if they stage any protest in the future"
+- Workers demanded: ₹40 per delivery (up from ₹26), shaded waiting areas, drinking water, fans
+- **CEO Albinder Dhindsa dismissed strike as "failure" — called workers "miscreants"** 
+
+### 2. **April 2023 Strike — Delhi NCR**
+- Hundreds of Blinkit delivery partners struck over **payout revision = lower earnings**
+- **Temporary closure of many dark stores**
+- Company had to negotiate 
+
+### 3. **December 2025 — January 2026 Nationwide Strikes**
+- 200,000+ gig workers across Blinkit, Zomato, Swiggy, Zepto, Amazon, Flipkart
+- Demands: higher pay, end to arbitrary deactivation, better insurance, minimum wage
+- **Government Response:** Labour Ministry directed platforms to end "10-minute delivery" promises
+- Blinkit **withdrew compulsory 10-minute delivery** after regulatory pressure 
+
+### 4. **Zomato RHP Risk Disclosure**
+- Blinkit acquisition: **US$568 million all-stock deal** (Aug 2022)
+- **1,600 employees fired** (March 2022) before acquisition
+- Risk: "Attracting and retaining delivery partners is critical" — admits dependence on gig workers 
+
+---
+
+## 📋 BLINKIT DELIVERY PARTNER CONTRACT — KEY CLAUSES
+
+| Clause | What It Says | Legal Problem |
+|--------|-------------|-------------|
+| **Relationship** | "Independent contractor," "principal-to-principal," "no employer-employee relationship" | **Same fiction as Zomato** — algorithmic control proves employment |
+| **Gig System** | Four-tier medal system (Diamond, Silver, Bronze, Blue) — performance-based booking slots | Algorithmic control over work availability |
+| **Payment** | ₹25–₹40 per order; surge pay ₹10–₹20 extra; weekly payout | No minimum guarantee; unilateral pricing |
+| **Onboarding Fee/Security Deposit** | Mandatory payment to start working | Workers pay to work |
+| **Termination** | "At any time for any reason" — immediate effect | No due process; arbitrary deactivation |
+| **Inactivity** | 15–21 days non-login = automatic deactivation | Loss of livelihood for brief absence |
+| **Liability** | Worker **solely liable** for all accidents; Blinkit pays nothing | Full risk shift to worker |
+| **Indemnity** | Worker must indemnify Blinkit for ALL claims, costs, damages | Unlimited liability |
+| **Insurance** | ₹10L death + ₹1L medical (active partners only) | Coverage lapses if deactivated |
+| **Jurisdiction** | Courts of New Delhi only | Forces distant litigation |
+| **Amendment** | Blinkit changes terms "without prior notice" — continued use = acceptance | Contract of adhesion |
+| **Photograph Use** | Blinkit can use worker photos for "marketing and advertising" | No additional compensation |
+
+---
+
+## 💰 EARNINGS & PAYMENT STRUCTURE
+
+| Component | Details |
+|-----------|---------|
+| **Base Pay Per Order** | ₹25–₹40 (metro); lower in tier-2 |
+| **Surge/Rain Bonus** | ₹10–₹20 extra per order |
+| **Joining Bonus** | ₹4,000–₹6,000 |
+| **Referral Rewards** | Up to ₹14,000 |
+| **Part-Time (4–5 hrs)** | ₹12,000–₹18,000/month |
+| **Full-Time (8–10 hrs)** | ₹25,000–₹35,000/month |
+| **Super Rider (12+ hrs)** | Up to ₹50,000/month |
+| **Payment Cycle** | Weekly or daily withdrawal via app |
+| **Expenses** | Fuel, maintenance, vehicle, insurance — ALL borne by worker |
+
+**Critical Issue:** After December 2025 strike, payout per 2.5 km **DROPPED from ₹36 to ₹31** — workers must do MORE deliveries for SAME earnings. 
+
+---
+
+## 🛡️ INSURANCE & SAFETY
+
+| Coverage | Amount | Conditions |
+|----------|--------|------------|
+| **Accidental Death** | ₹10 lakh | Active partner only |
+| **Medical Cover** | ₹1 lakh | Active partner only |
+| **Loss of Pay (Temporary Disability)** | ₹525/day, up to ₹50,000 | Injury causing temporary disability |
+| **OPD Support** | ₹5,000 | Active partners |
+| **Maternity (Female Partners)** | ₹40,000 (C-section) / ₹25,000 (normal) | 1,000 deliveries + 60 active days |
+| **Period Rest Days** | 2 days/month | Average daily income paid |
+| **ABHA ID** | Digital health records | 78,000+ partners created |
+
+**FY2024 Claims:** ₹52.9 crore total payout; 55% non-accident medical; claims doubled over 4 years 
+
+---
+
+## ⚖️ COURT CASES & LEGAL DISPUTES — BLINKIT
+
+| Case | Year | Status | Significance |
+|------|------|--------|-------------|
+| **Varanasi ID Blocking (Business & Human Rights)** | 2025 | **Documented retaliation** | Blinkit blocked IDs, forced no-letterhead agreements |
+| **Delhi NCR Strike (April 2023)** | 2023 | **Workers won temporary concessions** | Payout revision reversed after strike |
+| **Nationwide Strike (Dec 2025–Jan 2026)** | 2025–2026 | **Government intervened** | 10-minute delivery withdrawn; Labour Ministry flagged concerns |
+| **FSSAI Raid (Telangana, June 2024)** | 2024 | **Regulatory action** | Food safety violations at warehouse |
+| **IFAT v. Union of India** | 2021–ongoing | Pending | PIL seeking social security for ALL gig workers; Blinkit (via Zomato) named |
+
+---
+
+## 🎯 HOW TO USE THESE DOCUMENTS TO DEFEND BLINKIT WORKERS
+
+| If Worker Faces... | Use This Document | Legal Argument |
+|---|---|---|
+| **Arbitrary ID blocking after protest** | Business & Human Rights Report | Retaliation violates natural justice; forced agreements are coercive |
+| **Payout reduction after strike** | Frontline / Economic Times reports | Unilateral pay cuts = constructive dismissal; violates Code on Social Security |
+| **No accident compensation** | Zomato Health & Safety Report | Insurance only for active workers; deactivation = loss of coverage |
+| **10-minute delivery pressure** | Government directive (Dec 2025) | Labour Ministry officially discouraged ultra-fast delivery |
+| **Below minimum wage** | ILO Report + NLS Paper | Economic dependence + algorithmic control = employment |
+| **Forced to sign agreements to unblock ID** | Business & Human Rights Report | Coercion, duress, no company letterhead = invalid contract |
+| **No EPF/ESI** | Code on Social Security 2020 | Law mandates aggregator contributions from Nov 2025 |
+
+---
+
+## 📥 QUICK DOWNLOAD TABLE (Essential 5)
+
+| # | Document | Why It's Essential | PDF Link |
+|---|----------|-------------------|----------|
+| 1 | **Blinkit Delivery Partner T&Cs (Scribd)** | The actual contract — all clauses, termination, payment, liability | [View](https://www.scribd.com/document/805712158/English-Agreement) |
+| 2 | **Zomato/Blinkit Shared T&Cs (Runnr PDF)** | Same backend system — proves Zomato controls Blinkit workers | [Download](https://rr-driver-app-images.s3.ap-southeast-1.amazonaws.com/driver_agreements/delivery/v1/english_agreement.pdf) |
+| 3 | **Business & Human Rights Report** | **Smoking gun — Blinkit retaliated against protesting workers** | [Read](https://www.business-humanrights.org/en/latest-news/india-blinkit-accused-of-retaliating-against-gig-workers-by-blocking-ids-after-protest-over-wages-and-forced-work-hours/) |
+| 4 | **Zomato Health & Safety Report** | Insurance details, claims data, safety initiatives | [Download](https://b.zmtcdn.com/data/file_assets/93720629bed5214e067c1a3a7f4362fb1743054722.pdf) |
+| 5 | **Code on Social Security, 2020** | New law mandating gig worker benefits | [Download](https://www.indiacode.nic.in/bitstream/123456789/16823/1/aA2020-36.pdf) |
+
+---
+
+## 🔑 BLINKIT vs ZOMATO vs SWIGGY vs OLA vs UBER — COMPARISON
+
+| Aspect | **Blinkit** | **Zomato** | **Swiggy** | **Ola** | **Uber** |
+|--------|-----------|-----------|-----------|---------|----------|
+| **Parent Company** | Eternal (Zomato) | Eternal | Independent | Independent | International |
+| **Contract PDF** | ✅ Yes (Scribd) | ✅ Yes | ❌ No | ✅ Yes | ✅ Yes (UK) |
+| **Insurance** | Flat (via Zomato) | Flat (Acko) | Tiered (Gold/Silver/Bronze) | Flat (IndusInd) | Passenger-only (India) |
+| **Retaliation Documented** | ✅ **YES — ID blocking** | No | No | No | No |
+| **Strike History** | ✅ **Multiple strikes** | Dec 2025 | Dec 2025 | Multiple | Multiple |
+| **Government Action** | ✅ **10-min delivery withdrawn** | Same | Same | EPFO notice | GST notice |
+| **Court Ruling** | No direct ruling | No direct ruling | No direct ruling | **Karnataka HC — EMPLOYEES** | **UK SC — WORKERS** |
+| **Termination** | Immediate, no notice | Immediate, no notice | Immediate, no notice | Immediate, no notice | Immediate, no notice |
+| **Control Level** | Extreme — dark stores, 10-min delivery, GPS | High — GPS, ratings, medals | High — GPS, performance tiers | Extreme — speed limits, uniform | Extreme — fare, route, Real-Time ID |
+
+---
+
+## 🎯 BLINKIT'S UNIQUE VULNERABILITIES
+
+1. **Documented retaliation against protesting workers** — Business & Human Rights Resource Centre report is admissible evidence
+2. **Forced agreements with no letterhead** — invalid contracts under Indian Contract Act
+3. **CEO's public dismissal of strike** — "miscreants" language shows bad faith
+4. **10-minute delivery model** — officially discouraged by government after worker safety concerns
+5. **Same backend as Zomato (Runnr)** — proves centralized control, not independent contractor relationship
+6. **Dark store model** — workers are physically present at company-controlled locations = stronger employment argument
+
+**Bottom Line:** Blinkit workers have a **strong case** because:
+- **Retaliation is documented** (ID blocking, forced agreements)
+- **Same contract system as Zomato** (Runnr platform)
+- **Government already intervened** (10-minute delivery withdrawn)
+- **Multiple successful strikes** (April 2023, Dec 2025–Jan 2026)
+- **Code on Social Security 2020** now enforced (Nov 2025)
+
+Use the **Business & Human Rights report** as your primary weapon — it proves Blinkit actively punishes workers for exercising their rights.

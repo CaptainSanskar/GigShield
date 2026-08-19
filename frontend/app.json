@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "GigApp",
+    "slug": "GigApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "gigapp",
+    "splash": {
+      "backgroundColor": "#111116",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "GigApp needs camera access to capture evidence photos and documents.",
+        "NSPhotoLibraryUsageDescription": "GigApp needs photo library access to upload evidence images."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "extra": {},
+    "plugins": [
+      "expo-video",
+      "expo-image-picker",
+      "expo-file-system",
+      "@react-native-voice/voice"
+    ]
+  }
+}
